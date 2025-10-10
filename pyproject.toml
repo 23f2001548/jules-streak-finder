@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jules-streak-finder"
+version = "0.0.1"
+authors = [
+  { name="Jules", email="jules@example.com" },
+]
+description = "A simple package to find the longest positive streak in a list of numbers."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/example/jules-streak-finder"
+"Bug Tracker" = "https://github.com/example/jules-streak-finder/issues"
